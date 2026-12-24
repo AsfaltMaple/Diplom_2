@@ -9,6 +9,5 @@ DELETE_USER_URL=f"{BASE_URL}/auth/user"
 
 CREATE_ORDER_URL = f"{BASE_URL}/orders"
 INGREDIENTS = f"{BASE_URL}/ingredients"
-ORDER_LIST = f"{BASE_URL}/orders/all"
 
 WRONG_INGR_HASH = "тру ля ля"

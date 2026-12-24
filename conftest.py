@@ -1,8 +1,7 @@
 import pytest
 from burger_api import BurgerAPI
 import helpers
-import requests
-import data
+
 
 
 @pytest.fixture

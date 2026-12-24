@@ -84,6 +84,7 @@ class TestUserAuth:
         assert response.json()["success"] is False
         assert response.json()["message"] == "email or password are incorrect"
 
+
 @allure.parent_suite("Пользатель")
 @allure.suite("Обновление пользователя")
 class TestUserDataUpdate:
